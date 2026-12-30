@@ -84,3 +84,11 @@ cmp -s launcher.md prompt.md
 cmp -s launcher.md assistant-dev-prompt.md
 cmp -s launcher.md prompt-master-systematique.txt
 ```
+
+## Guide des interfaces
+
+Le tableau réunit les versions. Utiliser les commandes de copie associées au texte choisi.
+
+![Sélectionner une version](docs/screenshots/accueil/selectionner-une-version-0eb547.png)
+
+[Consulter le guide · 1 vue](docs/guide-interfaces.md)
